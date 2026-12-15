@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f1b2d" />
+      <stop offset="55%" stop-color="#050b14" />
+      <stop offset="100%" stop-color="#02060c" />
+    </linearGradient>
+    <linearGradient id="rim" x1="32" y1="2" x2="32" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.65)" />
+      <stop offset="50%" stop-color="rgba(255,255,255,0.16)" />
+      <stop offset="100%" stop-color="rgba(252,80,0,0.45)" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="rgba(125,211,252,0.28)" />
+      <stop offset="100%" stop-color="rgba(125,211,252,0)" />
+    </radialGradient>
+  </defs>
+
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" />
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#glow)" />
+  <rect x="2" y="2" width="60" height="60" rx="16" stroke="url(#rim)" stroke-width="2" />
+
+  <!-- Monogram JD -->
+  <text
+    x="31"
+    y="42"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+    font-size="27"
+    font-weight="800"
+    letter-spacing="-1"
+  >
+    JD
+  </text>
+
+  <!-- Forge-Bot orange accent dot -->
+  <circle cx="50" cy="14" r="4.5" fill="#fc5000" />
+</svg>
